@@ -1,0 +1,46 @@
+# Python Caches & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ── CONFIDENTIAL: Never commit these ──────────────────────────────────────────
+# API Keys & Secrets
+.env
+*.env
+
+# Core novelty source files (IP Protection - Professor's directive)
+src/retriever.py
+src/hallucination_guard.py
+src/generator.py
+src/evaluator.py
+app.py
+run_eval.py
+
+# Presentation & pitch materials (internal use only)
+pitch_guide.md
+pitch_guide.pdf
+MATHEMATICAL_FORMULATION.md
+PRESENTATION_SLIDES_AND_PITCH.md
+presentation/
+
+# ── Environment & Virtualenvs ──────────────────────────────────────────────────
+.venv/
+env/
+venv/
+ENV/
+
+# ── IDE & OS files ──────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ── Large Model Weights Cache ───────────────────────────────────────────────────
+.cache/
+models/
+*.pt
+*.bin
+*.safetensors
+
+# ── Benchmark outputs (generated locally) ──────────────────────────────────────
+benchmark_results.json

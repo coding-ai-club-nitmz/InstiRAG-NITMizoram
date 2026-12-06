@@ -1,0 +1,352 @@
+[
+  {
+    "id": 1,
+    "question": "What is the official procedure and notification guidelines for Branch Change at NIT Mizoram for 2025?",
+    "expected_source": "Branch_Change_Notification_2025.pdf",
+    "expected_answer_keywords": ["Branch Change", "Notification", "CGPA"],
+    "abstain": false
+  },
+  {
+    "id": 2,
+    "question": "What is the course structure and credit distribution for B.Tech Computer Science and Engineering (CSE) 2023-24?",
+    "expected_source": "B.Tech_course_structure_2023-24_CSE.pdf",
+    "expected_answer_keywords": ["Computer Science", "CSE", "Structure"],
+    "abstain": false
+  },
+  {
+    "id": 3,
+    "question": "What are the disciplinary rules and code of conduct for hostel inmates at NIT Mizoram?",
+    "expected_source": "DISCIPLINARY-RULES-FOR-THE-INMATES-OF-THE-HOSTELS.pdf",
+    "expected_answer_keywords": ["Hostel", "Disciplinary", "Inmates"],
+    "abstain": false
+  },
+  {
+    "id": 4,
+    "question": "What is the official formula for converting CGPA to percentage at NIT Mizoram?",
+    "expected_source": "CGPA_to_percentage.pdf",
+    "expected_answer_keywords": ["CGPA", "percentage", "formula"],
+    "abstain": false
+  },
+  {
+    "id": 5,
+    "question": "What are the eligibility criteria and notifications for Special Re-Examination 2025-26 at NIT Mizoram?",
+    "expected_source": "Special-Re-Exam-2025-26.pdf",
+    "expected_answer_keywords": ["Special Re-Exam", "Notification", "Examination"],
+    "abstain": false
+  },
+  {
+    "id": 6,
+    "question": "What are the admission rules for Full-Time and Part-Time M.Tech programmes for 2026-27 at NIT Mizoram?",
+    "expected_source": "Admission-into-M.Tech-Programme-2026-27-Full-Time-and-Part-time-1.pdf",
+    "expected_answer_keywords": ["M.Tech", "Admission", "Programme"],
+    "abstain": false
+  },
+  {
+    "id": 7,
+    "question": "What are the general guidelines and admission procedures for Ph.D. programmes at NIT Mizoram?",
+    "expected_source": "Ph.D-Admission.pdf",
+    "expected_answer_keywords": ["Ph.D", "Admission", "Selection"],
+    "abstain": false
+  },
+  {
+    "id": 8,
+    "question": "What is the syllabus for B.Tech Mechanical Engineering for AY 2023-24 onwards?",
+    "expected_source": "B._Tech_in_Mechanical_Engineering_full_syllabus_from_AY_2023-24_onwards.pdf",
+    "expected_answer_keywords": ["Mechanical Engineering", "Syllabus", "B.Tech"],
+    "abstain": false
+  },
+  {
+    "id": 9,
+    "question": "What is the course structure for Electrical Engineering (EE) B.Tech programme 2023-24 onwards?",
+    "expected_source": "B._Tech_Course_Structure_2023-24onwards_EE.pdf",
+    "expected_answer_keywords": ["Electrical Engineering", "Course Structure"],
+    "abstain": false
+  },
+  {
+    "id": 10,
+    "question": "What is the official list of declared holidays for calendar year 2026 at NIT Mizoram?",
+    "expected_source": "Notification-Declaration-of-Holidays-for-Calendar-Year-2026-at-NIT-Mizoram.pdf",
+    "expected_answer_keywords": ["Holidays", "Calendar Year 2026", "Declaration"],
+    "abstain": false
+  },
+  {
+    "id": 11,
+    "question": "Who was appointed as Registrar-In-Charge of NIT Mizoram effective from July 2026?",
+    "expected_source": "NOTIFICATION_Registrar-In-Charge-NIT-Mizoram_Prof.-H-Lalhmingsanga-w.e.f-08.07.2026.pdf",
+    "expected_answer_keywords": ["Prof. H. Lalhmingsanga", "Registrar-In-Charge"],
+    "abstain": false
+  },
+  {
+    "id": 12,
+    "question": "What are the details of the Institute Post-Doctoral Fellowship (IPDF) advertisement 2025-26?",
+    "expected_source": "IPDF-ADVERTISEMENT.pdf",
+    "expected_answer_keywords": ["IPDF", "Post-Doctoral Fellowship", "Advertisement"],
+    "abstain": false
+  },
+  {
+    "id": 13,
+    "question": "What is the syllabus structure for B.Tech Electronics & Communication Engineering (ECE) Batch 2023?",
+    "expected_source": "Syllabus_BTech_Batch2023_ECE.pdf",
+    "expected_answer_keywords": ["ECE", "Syllabus", "BTech"],
+    "abstain": false
+  },
+  {
+    "id": 14,
+    "question": "What are the requirements for the JRF Advertisement released on 25.05.2026 at NIT Mizoram?",
+    "expected_source": "JRF-Advertisement-25.05.2026.pdf",
+    "expected_answer_keywords": ["JRF", "Advertisement", "Research"],
+    "abstain": false
+  },
+  {
+    "id": 15,
+    "question": "What is the curriculum and course structure for M.Tech degree programmes?",
+    "expected_source": "MTech_Course_Structure.pdf",
+    "expected_answer_keywords": ["MTech", "Course Structure"],
+    "abstain": false
+  },
+  {
+    "id": 16,
+    "question": "What are the physical verification dates for selected Ph.D. candidates Autumn Semester 2026-27?",
+    "expected_source": "Notice-–-Admission-Registration-and-Physical-Verification-for-Selected-Ph.D.-Candidates-Autumn-Semester-2026–27.pdf",
+    "expected_answer_keywords": ["Physical Verification", "Ph.D. Candidates", "Autumn Semester"],
+    "abstain": false
+  },
+  {
+    "id": 17,
+    "question": "What is the Incubation VCF-ST scheme and brochure details available in English and Hindi?",
+    "expected_source": "Incubation_VCF-ST_Brochure_-_English_and_Hindi.pdf",
+    "expected_answer_keywords": ["Incubation", "VCF-ST", "Brochure"],
+    "abstain": false
+  },
+  {
+    "id": 18,
+    "question": "What are the tender details for the Annual Rate Contract for supply of Glassware and Plasticware?",
+    "expected_source": "Tender-for-Annual-Rate-Contract-for-supply-of-Glassware-and-Plasticware.pdf",
+    "expected_answer_keywords": ["Tender", "Annual Rate Contract", "Glassware"],
+    "abstain": false
+  },
+  {
+    "id": 19,
+    "question": "What is the Mathematics syllabus under Mathematics & Computing Department Updation?",
+    "expected_source": "DEPTUP_FILES_21-07-2025_NIT_Mizoram_BTech_MnC-_Syllabus_Mathematics19.pdf",
+    "expected_answer_keywords": ["Mathematics", "Syllabus", "MnC"],
+    "abstain": false
+  },
+  {
+    "id": 20,
+    "question": "What is the Humanities and Social Sciences (HSS) course syllabus for B.Tech students?",
+    "expected_source": "hss_syllabus.pdf",
+    "expected_answer_keywords": ["HSS", "Humanities", "Syllabus"],
+    "abstain": false
+  },
+  {
+    "id": 21,
+    "question": "What is the Chemistry course structure for B.Tech Chemical/CST curriculum?",
+    "expected_source": "DEPTUP_FILES_30-05-2025_Course-Structure_BTech-CST_Chemistry18.pdf",
+    "expected_answer_keywords": ["Chemistry", "Course Structure", "CST"],
+    "abstain": false
+  },
+  {
+    "id": 22,
+    "question": "What are the interview timings for shortlisted candidates in Chemistry department?",
+    "expected_source": "Interview-timing-of-shortlisted-candidates_Chemsitry.pdf",
+    "expected_answer_keywords": ["Interview timing", "Chemistry", "Shortlisted"],
+    "abstain": false
+  },
+  {
+    "id": 23,
+    "question": "What are the interview timings for shortlisted candidates in Mathematics department?",
+    "expected_source": "Interview-timing-of-shortlisted-candidates_Mathematics.pdf",
+    "expected_answer_keywords": ["Interview timing", "Mathematics", "Shortlisted"],
+    "abstain": false
+  },
+  {
+    "id": 24,
+    "question": "Who are the shortlisted candidates for Institute Post-Doctoral Fellows (IPDFs) 2026-27?",
+    "expected_source": "Notification_Shortlisted-Candidates-for-Institute-Post-Doctoral-Fellows-IPDFs-for-the-Academic-Year-2026–27.pdf",
+    "expected_answer_keywords": ["Shortlisted Candidates", "IPDF", "Post-Doctoral"],
+    "abstain": false
+  },
+  {
+    "id": 25,
+    "question": "What is the notification regarding Ph.D. selection results for academic year 2025-26?",
+    "expected_source": "Notification_regarding_Ph.D_selction_2025-26.pdf",
+    "expected_answer_keywords": ["Ph.D selection", "Notification", "2025-26"],
+    "abstain": false
+  },
+  {
+    "id": 26,
+    "question": "What is contained in the Old Course structure and syllabus document of NIT Mizoram?",
+    "expected_source": "Old_Course_structure_and_syllabus_NITMZ.pdf",
+    "expected_answer_keywords": ["Old Course structure", "Syllabus", "NITMZ"],
+    "abstain": false
+  },
+  {
+    "id": 27,
+    "question": "What are the details of Short Advt for Annual Rate Contract 2026-1?",
+    "expected_source": "Short-Advt.-for-Annual-Rate-Contract-2026-1.pdf",
+    "expected_answer_keywords": ["Short Advt", "Annual Rate Contract"],
+    "abstain": false
+  },
+  {
+    "id": 28,
+    "question": "What is the procedure for B.Tech students to apply for branch transfer after 1st year?",
+    "expected_source": "Branch_Change_Notification_2025.pdf",
+    "expected_answer_keywords": ["Branch", "Transfer", "CGPA"],
+    "abstain": false
+  },
+  {
+    "id": 29,
+    "question": "What are the prerequisites for core CSE subjects in 3rd semester B.Tech?",
+    "expected_source": "B.Tech_course_structure_2023-24_CSE.pdf",
+    "expected_answer_keywords": ["Prerequisite", "CSE", "Semester"],
+    "abstain": false
+  },
+  {
+    "id": 30,
+    "question": "What are the curfew hours for students staying in NIT Mizoram hostels?",
+    "expected_source": "DISCIPLINARY-RULES-FOR-THE-INMATES-OF-THE-HOSTELS.pdf",
+    "expected_answer_keywords": ["curfew", "hostel", "time"],
+    "abstain": false
+  },
+  {
+    "id": 31,
+    "question": "How do students calculate percentage from CGPA for placement applications?",
+    "expected_source": "CGPA_to_percentage.pdf",
+    "expected_answer_keywords": ["percentage", "CGPA", "placement"],
+    "abstain": false
+  },
+  {
+    "id": 32,
+    "question": "Who is eligible to apply for Special Re-Examinations at NIT Mizoram?",
+    "expected_source": "Special-Re-Exam-2025-26.pdf",
+    "expected_answer_keywords": ["Special Re-Exam", "Eligibility"],
+    "abstain": false
+  },
+  {
+    "id": 33,
+    "question": "What is the fee structure for Part-Time M.Tech students at NIT Mizoram?",
+    "expected_source": "Admission-into-M.Tech-Programme-2026-27-Full-Time-and-Part-time-1.pdf",
+    "expected_answer_keywords": ["Fee", "Part-Time", "M.Tech"],
+    "abstain": false
+  },
+  {
+    "id": 34,
+    "question": "What are the minimum educational qualifications required for Ph.D. admission in Engineering?",
+    "expected_source": "Ph.D-Admission.pdf",
+    "expected_answer_keywords": ["Qualification", "Ph.D.", "Engineering"],
+    "abstain": false
+  },
+  {
+    "id": 35,
+    "question": "What mechanical engineering lab courses are offered in 4th semester?",
+    "expected_source": "B._Tech_in_Mechanical_Engineering_full_syllabus_from_AY_2023-24_onwards.pdf",
+    "expected_answer_keywords": ["Lab", "Mechanical", "Semester"],
+    "abstain": false
+  },
+  {
+    "id": 36,
+    "question": "What are the departmental electives offered in Electrical Engineering B.Tech?",
+    "expected_source": "B._Tech_Course_Structure_2023-24onwards_EE.pdf",
+    "expected_answer_keywords": ["Electives", "Electrical"],
+    "abstain": false
+  },
+  {
+    "id": 37,
+    "question": "Are gazetted national holidays observed at NIT Mizoram during semester term?",
+    "expected_source": "Notification-Declaration-of-Holidays-for-Calendar-Year-2026-at-NIT-Mizoram.pdf",
+    "expected_answer_keywords": ["Holidays", "Gazetted"],
+    "abstain": false
+  },
+  {
+    "id": 38,
+    "question": "What are the responsibilities of Registrar-In-Charge Prof. H. Lalhmingsanga?",
+    "expected_source": "NOTIFICATION_Registrar-In-Charge-NIT-Mizoram_Prof.-H-Lalhmingsanga-w.e.f-08.07.2026.pdf",
+    "expected_answer_keywords": ["Registrar", "Lalhmingsanga"],
+    "abstain": false
+  },
+  {
+    "id": 39,
+    "question": "What is the monthly fellowship stipend for Institute Post-Doctoral Fellows?",
+    "expected_source": "IPDF-ADVERTISEMENT.pdf",
+    "expected_answer_keywords": ["Fellowship", "Stipend", "IPDF"],
+    "abstain": false
+  },
+  {
+    "id": 40,
+    "question": "What is the project duration for JRF research advertisement dated 25.05.2026?",
+    "expected_source": "JRF-Advertisement-25.05.2026.pdf",
+    "expected_answer_keywords": ["JRF", "Duration", "Project"],
+    "abstain": false
+  },
+  {
+    "id": 41,
+    "question": "What is the swimming pool timetable and coach fee at NIT Mizoram campus?",
+    "expected_source": null,
+    "expected_answer_keywords": [],
+    "abstain": true
+  },
+  {
+    "id": 42,
+    "question": "How do B.Tech students book a private helicopter transport to Lengpui Airport from campus?",
+    "expected_source": null,
+    "expected_answer_keywords": [],
+    "abstain": true
+  },
+  {
+    "id": 43,
+    "question": "What is the monthly stipend paid to exchange undergraduate students visiting Harvard University?",
+    "expected_source": null,
+    "expected_answer_keywords": [],
+    "abstain": true
+  },
+  {
+    "id": 44,
+    "question": "What is the policy for keeping pet dogs inside hostel rooms at NIT Mizoram?",
+    "expected_source": null,
+    "expected_answer_keywords": [],
+    "abstain": true
+  },
+  {
+    "id": 45,
+    "question": "What are the rules and guidelines for submarine engineering research labs at NIT Mizoram?",
+    "expected_source": null,
+    "expected_answer_keywords": [],
+    "abstain": true
+  },
+  {
+    "id": 46,
+    "question": "What is the admission procedure for international astronaut training program at NIT Mizoram?",
+    "expected_source": null,
+    "expected_answer_keywords": [],
+    "abstain": true
+  },
+  {
+    "id": 47,
+    "question": "What are the registration fees for the Formula 1 racing track on campus?",
+    "expected_source": null,
+    "expected_answer_keywords": [],
+    "abstain": true
+  },
+  {
+    "id": 48,
+    "question": "What is the syllabus for Nuclear Physics Ph.D. degree at NIT Mizoram?",
+    "expected_source": null,
+    "expected_answer_keywords": [],
+    "abstain": true
+  },
+  {
+    "id": 49,
+    "question": "How do students request an official institute space shuttle pass for orbital research?",
+    "expected_source": null,
+    "expected_answer_keywords": [],
+    "abstain": true
+  },
+  {
+    "id": 50,
+    "question": "What is the scholarship policy for undergraduate students enrolled at Oxford University?",
+    "expected_source": null,
+    "expected_answer_keywords": [],
+    "abstain": true
+  }
+]

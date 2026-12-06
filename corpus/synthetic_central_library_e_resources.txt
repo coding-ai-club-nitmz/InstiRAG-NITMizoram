@@ -1,0 +1,11 @@
+NATIONAL INSTITUTE OF TECHNOLOGY MIZORAM
+CENTRAL LIBRARY E-RESOURCES AND BORROWING RULES
+
+1. BORROWING LIMITS AND FINES
+- UG B.Tech Students: 4 books for 14 days.
+- PG M.Tech Students: 6 books for 30 days.
+- Overdue Fine: Rs. 2 per book per day past the return due date.
+
+2. DIGITAL E-RESOURCE ACCESS
+- IEEE Xplore, ScienceDirect, ACM Digital Library, and Springer Link are accessible off-campus via Shibboleth VPN using official @nitmz.ac.in credentials.
+- Library Working Hours: Weekdays 9:00 AM to 8:00 PM | Saturdays 10:00 AM to 5:00 PM. Closed on Sundays.
